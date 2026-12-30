@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Portafolio de Nicolas Camacho, estudiante de Ingeniería de Software. Proyectos, habilidades y contacto." data-en-content="Nicolas Camacho’s portfolio. Software Engineering student. Projects, skills, and contact information.">
+  <meta name="theme-color" content="#F2F4F6">
+  <title data-en="Nicolas Camacho | Portfolio">Nicolas Camacho | Portafolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body id="inicio">
+  <a class="skip-link" href="#contenido" data-en="Skip to content">Saltar al contenido</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="wordmark" href="#inicio">Nicolas Camacho</a>
+      <nav class="navigation" aria-label="Navegación principal" data-en-label="Main navigation">
+        <a href="#habilidades" data-en="Skills">Habilidades</a>
+        <a href="#proyectos" data-en="Projects">Proyectos</a>
+        <a href="#sobre-mi" data-en="About">Sobre mí</a>
+        <a href="#contacto" data-en="Contact">Contacto</a>
+        <!-- Guarda el PDF como cv.pdf junto a index.html y descomenta el enlace cuando esté listo. -->
+        <!-- <a class="nav-accent" href="cv.pdf">Ver CV <span aria-hidden="true">↗</span></a> -->
+      </nav>
+      <button class="language-toggle" type="button" aria-label="Cambiar a inglés" hidden>EN</button>
+    </div>
+  </header>
+
+  <main id="contenido" tabindex="-1">
+    <section class="hero container" aria-labelledby="presentacion">
+      <div>
+        <!-- Tux de Larry Ewing (lewing@isc.tamu.edu), creado con The GIMP. https://commons.wikimedia.org/wiki/File:Tux.png -->
+        <h1 id="presentacion">Nicolas <span class="hero-surname">Camacho<span class="hero-tux" aria-hidden="true"><span class="hero-tux-motion"><img src="tux.png" alt="" width="265" height="314"></span></span></span></h1>
+        <p class="hero-role" data-en="Software Engineering student">Estudiante de Ingeniería de Software</p>
+        <p class="hero-intro" data-en="I like understanding how technology works and turning that curiosity into practical projects.">Me interesa entender cómo funciona la tecnología y llevar esa curiosidad a proyectos concretos.</p>
+        <a class="primary-link" href="#proyectos"><span data-en="View projects">Ver proyectos</span> <span aria-hidden="true">↓</span></a>
+      </div>
+      <!-- Añade profile.jpg junto a index.html y descomenta la imagen para incluir tu retrato. -->
+      <!-- <img class="profile-photo" src="profile.jpg" alt="Retrato de Nicolas Camacho" width="360" height="450"> -->
+    </section>
+
+    <section class="section container" id="habilidades" aria-labelledby="titulo-habilidades">
+      <h2 id="titulo-habilidades" data-en="Skills">Habilidades</h2>
+      <div class="skills-grid">
+        <div class="skill-group">
+          <h3 data-en="Development">Desarrollo</h3>
+          <ul class="skill-list" role="list">
+            <li><img src="assets/skills/javascript.svg" alt="" width="24" height="24"> <span class="skill-name">JavaScript</span></li>
+            <li><img src="assets/skills/typescript.svg" alt="" width="24" height="24"> <span class="skill-name">TypeScript</span></li>
+            <li><img src="assets/skills/python.svg" alt="" width="24" height="24"> <span class="skill-name">Python</span></li>
+          </ul>
+        </div>
+        <div class="skill-group">
+          <h3 data-en="Databases">Bases de datos</h3>
+          <ul class="skill-list" role="list">
+            <li><img src="assets/skills/mysql.svg" alt="" width="24" height="24"> <span class="skill-name">MySQL</span></li>
+          </ul>
+        </div>
+        <div class="skill-group">
+          <h3 data-en="Environments and deployment">Entorno y despliegue</h3>
+          <ul class="skill-list" role="list">
+            <li>
+              <img src="tux.png" alt="" width="24" height="28">
+              <div>
+                <span class="skill-name">Linux</span>
+              </div>
+            </li>
+            <li>
+              <img src="assets/skills/docker.svg" alt="" width="24" height="24">
+              <div>
+                <span class="skill-name">Docker</span>
+              </div>
+            </li>
+            <li><img src="assets/skills/railway.svg" alt="" width="24" height="24"> <span class="skill-name">Railway</span></li>
+          </ul>
+        </div>
+        <div class="skill-group">
+          <h3 data-en="Version control">Control de versiones</h3>
+          <ul class="skill-list" role="list">
+            <li><img src="assets/skills/github.svg" alt="" width="24" height="24"> <span class="skill-name">GitHub</span></li>
+          </ul>
+        </div>
+        <div class="skill-group">
+          <h3 data-en="Cloud">Nube</h3>
+          <ul class="skill-list" role="list">
+            <li>
+              <img src="assets/skills/azure.svg" alt="" width="24" height="24">
+              <div>
+                <span class="skill-name">Azure</span>
+              </div>
+            </li>
+          </ul>
+        </div>
+        <div class="skill-group">
+          <h3 data-en="Development tools">Herramientas de desarrollo</h3>
+          <ul class="skill-list" role="list">
+            <li><img src="assets/skills/claude-code.svg" alt="" width="24" height="24"> <span class="skill-name">Claude Code</span></li>
+            <li><img src="assets/skills/codex.svg" alt="" width="24" height="24"> <span class="skill-name">Codex</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container" id="proyectos" aria-labelledby="titulo-proyectos">
+      <h2 id="titulo-proyectos" data-en="Projects">Proyectos</h2>
+
+      <article class="project">
+        <h3>PyLevel</h3>
+        <p data-en="I connected the Python exercise editor to a runner that uses disposable containers with Docker and gVisor.">Integré el editor de ejercicios de Python con un ejecutor que usa contenedores desechables con Docker y gVisor.</p>
+        <a class="project-link" href="https://github.com/NicolasSsC/PyLevel" aria-label="Ver código de PyLevel en GitHub" data-en-label="View PyLevel source code on GitHub"><span data-en="View source">Ver código</span> <span aria-hidden="true">↗</span></a>
+      </article>
+
+      <article class="project">
+        <h3>transmIA</h3>
+        <p data-en="I integrated TransMilenio routes, stations, and bus locations into a mobile map. I added tests for caching and handling stale data.">Integré rutas, estaciones y posiciones de buses de TransMilenio en un mapa móvil. Añadí pruebas para la caché y el manejo de datos atrasados.</p>
+        <a class="project-link" href="https://github.com/NicolasSsC/transmIA" aria-label="Ver código de transmIA en GitHub" data-en-label="View transmIA source code on GitHub"><span data-en="View source">Ver código</span> <span aria-hidden="true">↗</span></a>
+      </article>
+
+      <article class="project">
+        <h3 data-en="Mobile learning app">App móvil de estudio</h3>
+        <p data-en="As part of a team project, I implemented AI-generated study plans and improved how the app recognizes exercise answers.">En un proyecto de equipo, implementé la generación de planes de estudio con IA y mejoré el reconocimiento de respuestas en los ejercicios.</p>
+        <a class="project-link" href="https://github.com/NicolasSs1203/app-m-vil-Estudio" aria-label="Ver código de App móvil de estudio en GitHub" data-en-label="View the mobile learning app source code on GitHub"><span data-en="View source">Ver código</span> <span aria-hidden="true">↗</span></a>
+      </article>
+    </section>
+
+    <section class="section container about-section" id="sobre-mi" aria-labelledby="titulo-sobre-mi">
+      <div class="about-copy">
+        <h2 id="titulo-sobre-mi" data-en="About me">Sobre mí</h2>
+        <p data-en="I’m interested in how an idea becomes software someone can use. In academic projects, I usually start with a small prototype, listen to the team, and help coordinate the work when needed. When I see a way to make things better for the user, I try to put it into practice.">Me interesa entender cómo una idea se convierte en software que alguien puede usar. En mis proyectos académicos suelo empezar con una prueba pequeña, escuchar al equipo y asumir la coordinación cuando hace falta. Si veo una mejora que le sirve al usuario, intento llevarla a la práctica.</p>
+        <p data-en="I like working on problems that connect what users see with what happens behind the interface. I’ve explored how to make practice easier and how to turn external data into useful information. In both cases, I care about how the system responds when something fails and what the user can do next.">Me gusta trabajar en problemas que combinan lo que ve el usuario con lo que ocurre detrás de la interfaz. He explorado cómo facilitar la práctica y cómo convertir datos externos en información útil. En ambos casos, me importa comprobar cómo responde el sistema cuando algo falla y qué puede hacer la persona que lo usa.</p>
+      </div>
+
+      <!-- Añade data-en al texto que necesite traducción al inglés. -->
+      <div class="education">
+        <h3 data-en="Education and training">Formación</h3>
+
+        <div class="education-group">
+          <h4 data-en="Software Engineering">Ingeniería de Software</h4>
+          <p>Universitaria de colombia · 2025 · <span data-en="In progress">En curso</span></p>
+        </div>
+
+        <div class="education-group">
+          <h4 data-en="Courses">Cursos</h4>
+          <ul class="education-list" role="list">
+            <li>
+              <strong>Oracle Next Education Back-end-oracle</strong>
+              <p>Oracle · 2024</p>
+            </li>
+            <!-- Duplica el elemento li para añadir otro curso. -->
+          </ul>
+        </div>
+
+        <div class="education-group">
+          <h4 data-en="Certificates">Certificados</h4>
+          <ul class="education-list" role="list">
+            <li>
+              <strong data-en="[Certificate name]">[Nombre del certificado]</strong>
+              <p data-en="[Issuing organization] · [Year]">[Institución emisora] · [Año]</p>
+              <!-- Añade el enlace de verificación cuando lo tengas. -->
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container contact-section" id="contacto" aria-labelledby="titulo-contacto">
+      <div class="contact-intro">
+        <h2 id="titulo-contacto" data-en="Contact">Contacto</h2>
+        <p data-en="I’m looking for my first role on a technology team. If you have an internship, a junior opening, or a collaboration in mind, I’d like to hear from you.">Busco mi primera oportunidad en un equipo de tecnología. Si tienes una vacante para practicantes, un puesto junior o una colaboración en mente, escríbeme.</p>
+      </div>
+
+      <ul class="contact-links" role="list">
+        <li>
+          <a class="contact-link contact-link-primary" href="mailto:contacto@nacamacho.dev">
+            <span class="contact-label" data-en="Email">Correo electrónico</span>
+            <span class="contact-value">contacto@nacamacho.dev</span>
+            <span class="contact-arrow" aria-hidden="true">↗</span>
+          </a>
+        </li>
+        <li>
+          <a class="contact-link" href="tel:+573157560080">
+            <span class="contact-label" data-en="Phone">Teléfono</span>
+            <span class="contact-value">+57 315 756 0080</span>
+            <span class="contact-arrow" aria-hidden="true">↗</span>
+          </a>
+        </li>
+        <li>
+          <a class="contact-link" href="https://github.com/NicolasSsC">
+            <span class="contact-label">GitHub</span>
+            <span class="contact-value">@NicolasSsC</span>
+            <span class="contact-arrow" aria-hidden="true">↗</span>
+          </a>
+        </li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>Nicolas Camacho</span>
+      <a href="#inicio"><span data-en="Back to top">Volver arriba</span> <span aria-hidden="true">↑</span></a>
+    </div>
+  </footer>
+</body>
+</html>
